@@ -1,0 +1,41 @@
+@reference "../globals.css";
+
+.topbar {
+  @apply bg-ink text-[0.875rem] text-tint;
+}
+.topbarInner {
+  @apply flex min-h-10 items-center justify-between gap-4;
+}
+.header {
+  @apply bg-paper;
+}
+.headerInner {
+  @apply flex items-center gap-3 py-3 md:gap-6;
+}
+.logo {
+  @apply text-2xl font-black text-ink;
+}
+.iconButton {
+  @apply inline-flex size-11 cursor-pointer items-center justify-center rounded-md border border-rule bg-surface text-ink hover:bg-tint;
+}
+.nav {
+  @apply hidden border-y border-rule bg-surface md:block;
+}
+.navInner {
+  @apply flex items-center gap-1;
+}
+.navLink {
+  @apply inline-flex min-h-12 items-center px-3 font-semibold text-slate hover:text-ink;
+}
+.navLink[aria-current="page"] {
+  @apply font-bold text-ink;
+}
+.catButton {
+  @apply inline-flex min-h-12 cursor-pointer items-center gap-2 bg-navy px-5 font-bold text-tint hover:bg-slate;
+}
+.panel {
+  @apply absolute inset-x-0 top-full z-30 border-b border-rule bg-surface shadow-popover;
+}
+.mobilePanel {
+  @apply fixed inset-0 z-40 overflow-y-auto bg-paper p-4;
+}

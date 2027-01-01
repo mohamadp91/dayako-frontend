@@ -1,0 +1,17 @@
+@reference "../globals.css";
+
+.base {
+  @apply inline-flex items-center rounded-sm px-2 py-0.5 text-[0.8125rem] font-bold;
+}
+.neutral {
+  @apply bg-tint text-ink;
+}
+.ok {
+  @apply bg-ok-bg text-ok;
+}
+.pending {
+  @apply bg-pending-bg text-pending;
+}
+.error {
+  @apply bg-danger-bg text-danger;
+}

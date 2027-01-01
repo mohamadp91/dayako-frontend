@@ -1,0 +1,20 @@
+@reference "../globals.css";
+
+.field {
+  @apply flex flex-col gap-1.5;
+}
+.label {
+  @apply text-[0.9375rem] font-semibold text-ink;
+}
+.hint {
+  @apply text-sm text-slate;
+}
+.control {
+  @apply h-12 w-full rounded-md border border-steel bg-surface px-4 text-ink;
+}
+.control[aria-invalid="true"] {
+  @apply border-danger;
+}
+.error {
+  @apply text-sm font-semibold text-danger;
+}

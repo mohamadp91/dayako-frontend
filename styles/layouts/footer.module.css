@@ -1,0 +1,17 @@
+@reference "../globals.css";
+
+.footer {
+  @apply mt-16 bg-ink text-tint;
+}
+.grid {
+  @apply grid gap-8 py-10 md:grid-cols-4;
+}
+.heading {
+  @apply mb-3 font-bold text-surface;
+}
+.link {
+  @apply inline-flex min-h-11 items-center text-tint hover:text-gold hover:underline;
+}
+.bottom {
+  @apply flex flex-wrap items-center justify-between gap-2 border-t border-navy py-4 text-sm;
+}
