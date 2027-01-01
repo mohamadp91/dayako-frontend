@@ -1,0 +1,9 @@
+@reference "../globals.css";
+
+/* Cards are flat: hairline border, no shadow. */
+.card {
+  @apply rounded-lg border border-rule bg-surface;
+}
+.media {
+  @apply flex aspect-[4/3] items-center justify-center rounded-t-lg bg-tint text-navy;
+}

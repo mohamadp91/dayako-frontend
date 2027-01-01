@@ -1,0 +1,9 @@
+const config = {
+  semi: true,
+  singleQuote: false,
+  trailingComma: "all",
+  printWidth: 100,
+  plugins: ["prettier-plugin-tailwindcss"],
+  tailwindStylesheet: "./styles/globals.css",
+};
+export default config;

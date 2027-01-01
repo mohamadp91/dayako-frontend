@@ -1,0 +1,77 @@
+{
+  "breadcrumbs": {
+    "label": "مسیر صفحه",
+    "home": "خانه",
+    "products": "قطعات",
+    "categories": "دسته‌بندی قطعات",
+    "brands": "برندهای خودرو",
+    "search": "جست‌وجو"
+  },
+  "list": {
+    "title": "همهٔ قطعات",
+    "sortLabel": "مرتب‌سازی",
+    "sort": {
+      "relevance": "مرتبط‌ترین",
+      "newest": "جدیدترین",
+      "popular": "محبوب‌ترین",
+      "price_asc": "ارزان‌ترین",
+      "price_desc": "گران‌ترین"
+    },
+    "subcategories": "زیردسته‌ها",
+    "fitsVehicle": "مناسب {model} · {year}",
+    "empty": {
+      "title": "کالایی پیدا نشد",
+      "body": "فیلترها را تغییر دهید، یا قطعه را از ما درخواست کنید.",
+      "clear": "حذف همه فیلترها",
+      "request": "درخواست قطعه"
+    }
+  },
+  "filters": {
+    "title": "فیلترها",
+    "category": "دسته‌بندی",
+    "allCategories": "همهٔ دسته‌ها",
+    "brand": "برند",
+    "allBrands": "همهٔ برندها",
+    "price": "محدودهٔ قیمت (تومان)",
+    "from": "از",
+    "to": "تا",
+    "inStock": "فقط موجود",
+    "discounted": "تخفیف‌دار",
+    "apply": "اعمال فیلتر",
+    "clear": "حذف همه",
+    "active": "فیلترهای فعال",
+    "remove": "حذف فیلتر {name}",
+    "vehicle": "خودرو",
+    "changeVehicle": "تغییر خودرو",
+    "chooseVehicle": "انتخاب خودرو",
+    "priceFrom": "از {value} تومان",
+    "priceTo": "تا {value} تومان"
+  },
+  "pager": {
+    "label": "صفحه‌بندی",
+    "next": "صفحهٔ بعد",
+    "first": "بازگشت به ابتدای فهرست"
+  },
+  "card": {
+    "discount": "{percent, number}٪ تخفیف",
+    "inStock": "موجود",
+    "outOfStock": "ناموجود",
+    "fits": "مناسب خودروی شما",
+    "noImage": "بدون تصویر",
+    "labels": {
+      "newest": "جدیدترین",
+      "popular": "محبوب",
+      "best_seller": "پرفروش‌ترین"
+    }
+  },
+  "categoryPage": {
+    "title": "دسته‌بندی قطعات",
+    "lead": "قطعات را بر اساس دسته انتخاب کنید.",
+    "view": "مشاهده کالاها"
+  },
+  "brandsPage": {
+    "title": "برندهای خودرو",
+    "lead": "قطعهٔ خودروی شما، به تفکیک برند",
+    "pickTitle": "خودروی {brand} خود را انتخاب کنید"
+  }
+}

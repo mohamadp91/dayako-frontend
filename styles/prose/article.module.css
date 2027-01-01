@@ -1,0 +1,12 @@
+@reference "../globals.css";
+
+/* Long-form text (blog, legal pages). Populated in branch 5. */
+.article {
+  @apply max-w-prose space-y-4 text-lg leading-9;
+}
+.article h2 {
+  @apply mt-8 text-2xl font-bold;
+}
+.article a {
+  @apply font-semibold text-navy underline underline-offset-4;
+}

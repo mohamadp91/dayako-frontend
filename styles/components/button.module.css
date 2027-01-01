@@ -1,0 +1,27 @@
+@reference "../globals.css";
+
+.base {
+  @apply inline-flex h-12 min-w-11 cursor-pointer items-center justify-center gap-2 rounded-md border-[1.5px] px-6 font-bold transition-colors;
+}
+.base:disabled,
+.base[aria-disabled="true"] {
+  @apply cursor-not-allowed opacity-60;
+}
+.primary {
+  @apply border-gold bg-gold text-ink hover:border-gold-deep hover:bg-gold-deep;
+}
+.secondary {
+  @apply border-ink bg-transparent text-ink hover:border-slate hover:bg-slate hover:text-tint;
+}
+.onDark {
+  @apply border-tint bg-transparent text-tint hover:bg-tint hover:text-ink;
+}
+.danger {
+  @apply border-danger bg-transparent text-danger hover:bg-danger hover:text-surface;
+}
+.small {
+  @apply h-11 px-4 text-[0.9375rem];
+}
+.text {
+  @apply inline-flex min-h-11 items-center font-semibold text-navy underline-offset-4 hover:text-slate hover:underline;
+}
